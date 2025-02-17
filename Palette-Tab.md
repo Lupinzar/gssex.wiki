@@ -1,7 +1,7 @@
 gssex operates with two palette sets at any time. The first is the set of palettes from the savestate opened. The second is the Global Palette which can be user defined. gssex allows switching between these two at any time by clicking the palette icon on the top menu bar.
 
 # State Palette
-This palette set represents the current color ram of the savestate loaded. If no save state is loaded the swatch will be all black. This palette is read-only.
+This palette set represents the current color ram of the savestate loaded. If no save state is loaded the swatch will be all black. You can right click on an individual color to copy it over to the Global Palette to the same index location. This palette is read-only.
 * Export - Brings up a file save dialog to save palette to disk.
   * JSON - basic array of RGB values. This can be re-imported into gssex at a later date.
   * Image - save a swatch of the palette as a PNG file.
