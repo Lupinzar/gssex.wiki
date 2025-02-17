@@ -20,19 +20,21 @@ Used for finding and assembling sprites loaded into VRAM.
 # Keyboard Shortcuts
 Note that form controls may interfere with some of these. If the shortcut is not working, make sure to click off any buttons or inputs.
 
-# Tab-wide
+## Tab-wide
 Ctrl + S - save VRAM image to disk
 Ctrl + C - copy VRAM image to clipboard
 Ctrl + Shift + S - save Tile Loupe image to disk
 Ctrl + Shift + C - copy Tile Loupe image to clipboard
 
-# Tile Loupe context
+## Tile Loupe context
 **These shortcuts only work if the mouse cursor is over the Tile Loupe image area.**
-Right Arrow - Advance forward by single tile
-Left Arrow - Advance backward by single tile
-Down - Advance forward by width x height tiles
-Up - Advance backward by width x height tiles
-Ctrl + Right Arrow - Increase width by 1 tile
-Ctrl + Left Arrow - Decrease width by 1 tile
-Ctrl + Down Arrow - Increase height by 1 tile
-Ctrl + Up Arrow - Decrease height by 1 tile
+| Combo | Result |
+| ---- | --- |
+| Right Arrow | Advance forward by single tile |
+| Left Arrow | Advance backward by single tile |
+| Down | Advance forward by width x height tiles |
+| Up | Advance backward by width x height tiles |
+| Ctrl + Right Arrow | Increase width by 1 tile |
+| Ctrl + Left Arrow | Decrease width by 1 tile |
+| Ctrl + Down Arrow | Increase height by 1 tile |
+| Ctrl + Up Arrow | Decrease height by 1 tile |
