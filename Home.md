@@ -4,9 +4,9 @@ gssex is a visual tool designed to open savestate files produced by emulators an
 
 Sections:
 
-* [Concepts & General Workflow]
-* [Palette Tab]
-* [VRAM Tab]
-* [RAW Tiles Tab]
-* [Tile Maps Tab]
-* [Sprites Tab]
+* [[Concepts & General Workflow]]
+* [[Palette Tab]]
+* [[VRAM Tab]]
+* [[RAW Tiles Tab]]
+* [[Tile Maps Tab]]
+* [[Sprites Tab]]
