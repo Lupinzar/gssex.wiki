@@ -21,10 +21,12 @@ Used for finding and assembling sprites loaded into VRAM.
 Note that form controls may interfere with some of these. If the shortcut is not working, make sure to click off any buttons or inputs.
 
 ## Tab-wide
-Ctrl + S - save VRAM image to disk
-Ctrl + C - copy VRAM image to clipboard
-Ctrl + Shift + S - save Tile Loupe image to disk
-Ctrl + Shift + C - copy Tile Loupe image to clipboard
+| Combo | Result |
+| ----- | ------ |
+| Ctrl + S | save VRAM image to disk |
+| Ctrl + C | copy VRAM image to clipboard |
+| Ctrl + Shift + S | save Tile Loupe image to disk |
+| Ctrl + Shift + C | copy Tile Loupe image to clipboard |
 
 ## Tile Loupe context
 **These shortcuts only work if the mouse cursor is over the Tile Loupe image area.**
