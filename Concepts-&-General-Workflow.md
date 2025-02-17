@@ -1,6 +1,6 @@
 The tool is designed for fast workflow when extracting graphics. The way this functions is by having a **working directory** selected. It's recommended to create a directory with all of the savesates you wish to work on. You can then open this directory in gssex and use its internal navigation to move between each file very quickly.
 
-![image](https://github.com/user-attachments/assets/0c08122e-4bfd-4471-8691-975aa6c0d9c1)
+![concepts](https://github.com/user-attachments/assets/778f8601-69ca-4dd9-8fa3-d39da337d057)
 
 1. Opens a directory and loads the first savestate in the directory.
 2. Opens a specific savestate file, and sets the working directory to the directory containing the file.
