@@ -19,7 +19,6 @@ The Tile Maps tab allows you to extract the Genesis scroll planes (layers).
 # Keyboard Shortcuts
 Note that form controls may interfere with some of these. If the shortcut is not working, make sure to click off any buttons or inputs.
 
-## Tab-wide
 | Combo | Result |
 | ----- | ------ |
 | Ctrl + S | save tile map image to disk |
