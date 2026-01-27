@@ -17,9 +17,9 @@ The Tile Maps tab allows you to extract the Genesis scroll planes (layers).
 | Screen + Scroll Marks | Renders the tile map as with the screen mode, but adds a "ruler" of sorts on the top and left of the image. A narrow strip will have RGB pixels that represent the scroll offset. The R channel represents positive or negative: 0 for positive, 0xFF for negative. G and B channels represent the offset value. |
 
 # Keyboard Shortcuts
-Note that form controls may interfere with some of these. If the shortcut is not working, make sure to click off any buttons or inputs.
+Listed key combos are defaults and can be changed in the settings tab.
 
-| Combo | Result |
+| Keys (Default) | Result |
 | ----- | ------ |
-| Ctrl + S | save tile map image to disk |
-| Ctrl + C | copy tile map image to clipboard |
+| F | save tile map image to disk |
+| C | copy tile map image to clipboard |
