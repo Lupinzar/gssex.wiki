@@ -24,11 +24,11 @@ Click on a line in the Sprite Table to display that individual sprite in the fra
 | Sprites | Crop image to only rendered sprites. Useful for capturing *meta* sprites that use multiple hardware sprites. Cropped area is based on tile dimensions, not pixels. |
 
 # Keyboard Shortcuts
-Note that form controls may interfere with some of these. If the shortcut is not working, make sure to click off any buttons or inputs.
+Listed key combos are defaults and can be changed in the settings tab.
 
-| Combo | Result |
+| Keys (Default) | Result |
 | ----- | ------ |
-| Ctrl + S | save selected individual sprite to disk |
-| Ctrl + C | copy selected individual sprite to clipboard |
-| Shift + Ctrl + S | save Sprite Group image to disk |
-| Shift + Ctrl + C | copy Sprite Group image to clipboard |
+| F | save selected individual sprite to disk |
+| C | copy selected individual sprite to clipboard |
+| Ctrl + F | save Sprite Group image to disk |
+| Ctrl + C | copy Sprite Group image to clipboard |
