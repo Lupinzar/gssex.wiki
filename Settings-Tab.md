@@ -6,3 +6,7 @@ The **Settings** tab controls some global options for the tool.
 * **Save State Format** - Allows you to specifically select which emulator savestates you are opening. Unfortunately even emulators that use the Genecyst format as a basis sometimes have minor differences. To get the best results make sure you select the correct format here.
 
 Any of these options can be changed at any time. If gssex is in a directory with write permissions, changes will be persisted to a config file on disk.
+
+# Keyboard Shortcuts
+
+Use the **Keyboard Shortcuts** button to open a window to rebind keyboard shortcuts for gssex. If gssex is in a directory with write permissions, changes will persist to a separate config file. If you need to reset defaults, delete `keys.json` in the gssex directory. It is not recommended to change this file manually.
