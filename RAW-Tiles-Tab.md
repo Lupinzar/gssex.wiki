@@ -27,36 +27,35 @@ Used for finding and assembling sprites.
 * Save / Copy can be used to either save the image in the loupe to disk or copy to clipboard. No zoom is applied to these images.
 
 # Keyboard Shortcuts
-Note that form controls may interfere with some of these. If the shortcut is not working, make sure to click off any buttons or inputs.
+Note that form controls may interfere with some of these. If the shortcut is not working, make sure to click off any buttons or inputs. Listed key combos are defaults and can be changed in the settings tab.
 
-## Tab-wide
-| Combo | Result |
+## Main
+| Keys (Default) | Result |
 | ----- | ------ |
-| Ctrl + S | save raw tiles image to disk |
-| Ctrl + C | copy raw tiles image to clipboard |
-| Ctrl + Shift + S | save Tile Loupe image to disk |
-| Ctrl + Shift + C | copy Tile Loupe image to clipboard |
+| F | save raw tiles image to disk |
+| C | copy raw tiles image to clipboard |
+| Ctrl + F | save Tile Loupe image to disk |
+| Ctrl + C | copy Tile Loupe image to clipboard |
 
-## Main Tiles Area context
-**These shortcuts only work if the mouse cursor is over the main image area.**
-| Combo | Result |
+## Main Tiles Area
+Defaults to WASD with Control and Shift modifiers.
+| Keys (Default) | Result |
 | ---- | --- |
-| Right Arrow | Advance offset forward by 1 byte (2 pixels) |
-| Left Arrow | Advance offset backward by 1 byte (2 pixels) |
-| Down | Advance offset forward by 1 line of tiles |
-| Up | Advance offset backward by 1 line of tiles |
-| Shift + Right Arrow | Advance offset forward by 1 tile |
-| Shift + Left Arrow | Advance offset backward by 1 tile |
-| Shift + Down | Advance offset forward by width x height tiles |
-| Shift + Up | Advance offset backward by width x height tiles |
-| Ctrl + Right Arrow | Increase width by 1 tile |
-| Ctrl + Left Arrow | Decrease width by 1 tile |
-| Ctrl + Down Arrow | Increase height by 1 tile |
-| Ctrl + Up Arrow | Decrease height by 1 tile |
+| D | Advance offset forward by 1 byte (2 pixels) |
+| A | Advance offset backward by 1 byte (2 pixels) |
+| S | Advance offset forward by 1 tile |
+| W | Advance offset backward by 1 tile |
+| Shift + D | Advance offset forward by 1 line of tiles |
+| Shift + A | Advance offset backward by 1 line of tiles |
+| Shift + S | Advance offset forward by width x height tiles |
+| Shift + W | Advance offset backward by width x height tiles |
+| Ctrl + D | Increase width by 1 tile |
+| Ctrl + A | Decrease width by 1 tile |
+| Ctrl + S | Increase height by 1 tile |
+| Ctrl + W | Decrease height by 1 tile |
 
-## Tile Loupe context
-**These shortcuts only work if the mouse cursor is over the Tile Loupe image area.**
-| Combo | Result |
+## Tile Loupe
+| Keys (Default) | Result |
 | ---- | --- |
 | Right Arrow | Advance forward by single tile |
 | Left Arrow | Advance backward by single tile |
