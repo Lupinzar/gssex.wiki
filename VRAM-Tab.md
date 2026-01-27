@@ -20,17 +20,16 @@ Used for finding and assembling sprites loaded into VRAM.
 # Keyboard Shortcuts
 Note that form controls may interfere with some of these. If the shortcut is not working, make sure to click off any buttons or inputs.
 
-## Tab-wide
-| Combo | Result |
+## Main
+| Keys (Default) | Result |
 | ----- | ------ |
-| Ctrl + S | save VRAM image to disk |
-| Ctrl + C | copy VRAM image to clipboard |
-| Ctrl + Shift + S | save Tile Loupe image to disk |
-| Ctrl + Shift + C | copy Tile Loupe image to clipboard |
+| F | save VRAM image to disk |
+| C | copy VRAM image to clipboard |
+| Ctrl + F | save Tile Loupe image to disk |
+| Ctrl + C | copy Tile Loupe image to clipboard |
 
-## Tile Loupe context
-**These shortcuts only work if the mouse cursor is over the Tile Loupe image area.**
-| Combo | Result |
+## Tile Loupe
+| Keys (Default) | Result |
 | ---- | --- |
 | Right Arrow | Advance forward by single tile |
 | Left Arrow | Advance backward by single tile |
