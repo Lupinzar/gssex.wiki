@@ -6,6 +6,7 @@ Sections:
 
 * [[Concepts & General Workflow]]
 * [[Settings Tab]]
+* [[Watcher Tab]]
 * [[Palette Tab]]
 * [[VRAM Tab]]
 * [[RAW Tiles Tab]]
